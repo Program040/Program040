@@ -24,7 +24,6 @@ Turning ideas into solutions that improve lives.
 </p>
 
 ---
-
 ## 🚀 About Me
 
 Soy estudiante de Ingeniería de Sistemas en la Universidad Católica de Colombia.
@@ -59,26 +58,10 @@ Creo que la innovación tiene sentido cuando resuelve problemas reales y produce
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Program040&show_icons=true&theme=tokyonight"/>
-</p>
-
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Program040&theme=tokyonight"/>
-</p>
-
----
-
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Program040&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
