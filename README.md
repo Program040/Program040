@@ -1,4 +1,11 @@
-<h1 align="center">👋 Hola, soy AJ</h1>
+<p align="center">
+  <img src="./banner.png" width="100%" alt="AJ Banner">
+</p>
+
+# 👋 Hola, soy AJ
+
+
+
 
 <h3 align="center">💻 Estudiante de Ingeniería de Sistemas | Colombia 🇨🇴</h3>
 
