@@ -1,16 +1,32 @@
-## Hi there 👋
+👋 Hola, soy AJ
+🎓 Estudiante de Ingeniería de Sistemas
 
-<!--
-**Program040/Program040** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Me gusta desarrollar proyectos con:
 
-Here are some ideas to get you started:
+Java
+Python
+JavaScript
+React
+SQL
+Oracle Database
+🚀 Actualmente aprendiendo:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desarrollo Web
+Inteligencia Artificial
+Bases de Datos
+Ciberseguridad
+📍 Bogotá, Colombia
+
+💻 Tecnologías
+JavaPythonJavaScriptReactOracle
+
+📊 GitHub Stats
+GitHub Stats
+
+🔥 Racha de contribuciones
+GitHub Streak
+
+📈 Lenguajes más usados
+Top Langs
+
+⭐ Gracias por visitar mi perfil.
